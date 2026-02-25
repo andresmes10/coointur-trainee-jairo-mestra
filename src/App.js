@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./App.css";
 import { conductores as data } from "./data/conductores";
 import ListaConductores from "./components/ListaConductores";
 import DetalleConductor from "./components/DetalleConductor";
@@ -26,7 +27,7 @@ function App() {
   };
 
   return (
-    <div style={{ padding: "20px" }}>
+    <div className="container">
       <h1>Panel de Conductores</h1>
 
       {conductorSeleccionado ? (
